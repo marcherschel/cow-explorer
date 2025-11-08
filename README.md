@@ -7,8 +7,6 @@ A visualization of the [Correlates of War Militarized Interstate Dispute Locatio
 - Marc Herschel ([@mynttt](https://github.com/mynttt))
 - Marten Meinhardt ([@mMeinhardt](https://github.com/mMeinhardt))
 
-### A demo version of this data explorer has been deployed under: [cow.herschel.io](https://cow.herschel.io)
-
 ## Dataset
 
 The Correlates of War[3] dataset has been used. Conflict locations are visualized via the MIDLOC-A records of the MIDLOC v2.1[5] dataset. Additional metadata is fetched by relying on the MID[6] dataset. The National Material Capabilities v5.0[7] dataset is used to gain more information over the participating countries military capabilities. World countries[8] is used to display the flags of participating countries. To populate the histogram data `ui/hist_war.csv` we've used the `tooling/create_date_histogramm.py` script. The CSV data has been imported via SQLites[2] import-function.
