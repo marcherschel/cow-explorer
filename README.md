@@ -4,7 +4,7 @@
 
 A visualization of the [Correlates of War Militarized Interstate Dispute Locations v2.1](https://correlatesofwar.org/data-sets/MIDLOC) dataset using d3js, Flask and SQLite3.
 
-- Marc Herschel ([@mynttt](https://github.com/mynttt))
+- Marc Herschel ([@marcherschel](https://github.com/marcherschel))
 - Marten Meinhardt ([@mMeinhardt](https://github.com/mMeinhardt))
 
 ## Dataset
